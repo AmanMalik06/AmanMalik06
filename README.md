@@ -8,11 +8,11 @@ Most of what's here is end-to-end work: the data, the SQL or notebook, and a REA
 
 ---
 
-### ⭐ Flagship project
+### ⭐ Flagship: my college final year project
 
 | Project | What it does | Key results | Tools | Links |
 |---|---|---|---|---|
-| **OncoScan: cancer detection** (final year project) | Django web app: upload a breast tissue image, a lung CT slice or a PDF medical report and get a prediction with a confidence score. Sample scans included, so anyone can try it | Breast tissue CNN (BreakHis) 93.5% · Lung CT CNN (normal / benign / malignant) 91.2% · PDF report logistic regression up to 95.6% | Python, TensorFlow/Keras, scikit-learn, pdfplumber, Django | [Live demo](https://oncoscan-wg5d.onrender.com) · [Code](https://github.com/AmanMalik06/cancer-detection-using-machine-learning) |
+| **OncoScan: cancer detection** (college final year project, NMIT) | Django web app: upload a breast tissue image, a lung CT slice or a PDF medical report and get a prediction with a confidence score. Sample scans included, so anyone can try it | Breast tissue CNN (BreakHis) 93.5% · Lung CT CNN (normal / benign / malignant) 91.2% · PDF report logistic regression up to 95.6% | Python, TensorFlow/Keras, scikit-learn, pdfplumber, Django | [Live demo](https://oncoscan-wg5d.onrender.com) · [Code](https://github.com/AmanMalik06/cancer-detection-using-machine-learning) |
 
 <sub>The demo runs on a free server, so the first load can take a minute to wake up.</sub>
 
@@ -20,7 +20,7 @@ Most of what's here is end-to-end work: the data, the SQL or notebook, and a REA
 
 | Project | What it does | Key results | Tools | Links |
 |---|---|---|---|---|
-| **Olist e-commerce SQL analysis** | ~100k real orders from a Brazilian marketplace, cleaned and analysed in SQL: 19 data quality checks, 12 analysis queries covering cohorts, funnel and RFM, plus a dashboard | On-time orders average 4.2-4.3 stars, 8+ days late drops to 1.7. Only 3.1% of customers ever order twice | SQL (DuckDB, window functions, CTEs), Python, Streamlit | [Live dashboard](https://amanmalik-olist-sql.streamlit.app) · [Code](https://github.com/AmanMalik06/olist-sql-analysis-dashboard) |
+| **Olist e-commerce SQL analysis** | ~100k real orders from a Brazilian marketplace, cleaned and analysed in SQL: 19 data quality checks, 12 analysis queries covering cohorts, funnel and RFM, plus a dashboard | On-time orders average 4.2-4.3 stars, 8+ days late drops to 1.7. Only 3.1% of customers ever order twice | SQL (DuckDB, window functions, CTEs), Python, Streamlit | [Code](https://github.com/AmanMalik06/olist-sql-analysis-dashboard) |
 | **India digital payments** | 5-page Power BI report on PhonePe Pulse UPI data (2018-2026) across 36 states and 790 districts, built on a star schema | Value up 18.3% year on year while the average payment shrinks to ₹1,118 (from a ₹1,907 peak) | Power BI, DAX (60 measures), Power Query, Python | [Code](https://github.com/AmanMalik06/india-digital-payments-powerbi) |
 | **Telecom churn prediction** | Predicts which of 7,043 IBM Telco customers will leave, explains why with SHAP, and picks who is worth calling | 0.863 ROC AUC; contacting the right 40% raises modelled retention profit from $19.2k to $64.7k | Python, LightGBM, SHAP, scikit-learn | [Code](https://github.com/AmanMalik06/telecom-churn-prediction-shap) |
 | **Retail demand forecasting** | 28-day daily forecasts for 72 store-product series using lags, promotions, holidays and weather | WAPE down from 35.6% (Holt-Winters) to 25.0%, roughly 30% less error | Python, LightGBM, Holt-Winters, pandas | [Code](https://github.com/AmanMalik06/retail-demand-forecasting) |
